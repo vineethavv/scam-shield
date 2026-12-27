@@ -2,7 +2,7 @@
 
 Helps elders spot scam messages and calls in Telugu, Hindi or English.
 
-**Live app:** YOUR_APP_LINK
+**Live app:** https://scamshield20.streamlit.app/
 
 ## Problem
 Many elderly people get fake calls and messages asking for OTPs or money.
